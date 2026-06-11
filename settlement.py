@@ -7,3 +7,4 @@ class SettlementType(Enum):
     MIGRATION_READY = "MIGRATION_READY"
     TEST_FULL_FLOW = "TEST_FULL_FLOW"
     PRINCIPAL = "PRINCIPAL"
+    XYZ = "XYZ"
