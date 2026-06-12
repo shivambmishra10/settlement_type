@@ -16,6 +16,9 @@ class AssetClass(Enum):
     CDS = "CDS"
     EQUITY_SWAP = "EQUITY_SWAP"
     BOND = "BOND"
+    # Represents the legacy Pyramid system being migrated to the new settlement engine.
+    # Trades under this class originate from the decommissioned Pyramid platform
+    # and are actively being transitioned as part of the CLN Migration Project.
     PYRAMID_LEGACY = "PYRAMID_LEGACY"
     CLN_MIGRATION = "CLN_MIGRATION"
 
